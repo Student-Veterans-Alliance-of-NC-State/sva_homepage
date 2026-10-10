@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td width="180" align="center" valign="middle">
-      <img src="assets/sva_logo.jpeg" alt="SVA at NC State logo" width="150">
+      <img src="assets/sva-logo.webp" alt="SVA at NC State logo" width="150">
     </td>
     <td valign="middle">
       <h1>SVA at NC State Website</h1>
