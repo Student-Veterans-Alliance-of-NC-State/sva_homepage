@@ -8,9 +8,7 @@
       <p>The official website for the <strong>SVA at NC State</strong> student organization. A simple static site built with vanilla HTML, CSS, and JavaScript, hosted on GitHub Pages.</p>
     </td>
   </tr>
-</table># SVA at NC State Website
-
-The official website for the **SVA at NC State** student organization. It is a simple static site built with vanilla HTML, CSS, and JavaScript, and hosted on GitHub Pages.
+</table>
 
 ## Overview
 
