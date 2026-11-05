@@ -1,6 +1,6 @@
 <!--
     Page: Index/Landing
-    This is the MAIN page of the SVA at NC State website all other links lead out of this one. This page includes the main
+    This is the MAIN page of the SVA at NC State website; all other links lead out of this one. This page includes the main
     banner/highlight reel and how to join the organization.
 
     Index Sub-Pages:
@@ -11,24 +11,34 @@
 
     Author: Brian Crouse
 -->
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Veteran's Alliance at NC State</title>
-
-    <script src="https://cdn.tailwindcss.com"></script>   
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | Student Veteran's Alliance at NC State</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body data-page="home">
     <div class="page_header">
-        <img id="logo" src="./images/sva_logo">
-        <h1>Student Veteran's Alliance at NC State</h1>
-        <!-- TODO -->
+      <img class="logo_circle" src="sva-logo.webp" alt="SVA Logo">
+      <h1>Student Veterans Alliance</h1>
+      <p>
+        <a class="btn" href="#">Join the SVA</a>
+        <!-- TODO: add join link -->
+      </p>
     </div>
-    <div class="page_header_bar">
-        <!-- TODO -->
+    <main>
+      <h2>Serving those who served.</h2>
+      <p class="lead">
+        The Student Veteran's Alliance at NC State is a community of student
+        veterans, service members, and military-connected students. We connect
+        members with peers, campus and VA resources, and events.
+      </p>
+    </main>
+    <div class="footer">
+      &copy Student Veterans Alliance of NC State 2026
     </div>
-    <p>&copy; 2026 Student Veterans Alliance of North Carolina State University. All rights reserved.</p>
-</body>
+    <script src="./assets/js/site.js" data-root="."></script>
+  </body>
 </html>

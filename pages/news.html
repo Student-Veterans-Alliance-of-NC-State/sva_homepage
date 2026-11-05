@@ -1,27 +1,49 @@
-<!--
-    Page: News
-    This page houses news articles related to the SVA (NC State), 'big' SVA, the Dept. of Veteran Affairs (VA)
-    and other organizations which influence member's lives.
-
-    Author: Brian Crouse
--->
-<!DOCTYPE html>
+<!-- Page: News -->
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Veteran's Alliance at NC State</title>
-
-    <script src="https://cdn.tailwindcss.com"></script>   
-</head>
-<body>
-    <div class="page_header">
-        <img id="logo" src="./images/sva_logo">
-        <h1>Student Veteran's Alliance at NC State</h1>
-    </div>
-    <div class="page_header_bar">
-        <a>Events</a>
-        <a></a>
-    </div>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>News | Student Veteran's Alliance at NC State</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+  </head>
+  <body data-page="news">
+    <div id="site-header"></div>
+    <main>
+      <h2>News</h2>
+      <div id="articles"><p class="empty">Loading articles...</p></div>
+      <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+      <script>
+        fetch("../news_articles/manifest.json")
+          .then((r) => {
+            if (!r.ok) throw new Error();
+            return r.json();
+          })
+          .then((items) => {
+            const box = document.getElementById("articles");
+            if (!items.length) {
+              box.innerHTML =
+                '<p class="empty">No articles yet. Check back soon.</p>';
+              return;
+            }
+            box.innerHTML = items
+              .map((a) => {
+                const d = new Date(a.date + "T00:00:00").toLocaleDateString(
+                  "en-US",
+                  { year: "numeric", month: "long", day: "numeric" },
+                );
+                return `<article class="article"><h3>${a.title}</h3><time datetime="${a.date}">${d}</time><div class="body">${marked.parse(a.body)}</div></article>`;
+              })
+              .join("");
+          })
+          .catch(() => {
+            document.getElementById("articles").innerHTML =
+              '<p class="empty">Articles could not be loaded. Run build_news.py, then view the site through a web server (not file://).</p>';
+          });
+      </script>
+    </main>
+    <div id="site-footer"></div>
+    <script src="../assets/js/site.js" data-root=".."></script>
+  </body>
 </html>
