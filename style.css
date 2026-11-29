@@ -8,6 +8,7 @@
 * {
   box-sizing: border-box;
 }
+
 body {
   margin: 0;
   font-family: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
@@ -31,7 +32,7 @@ h3 {
 /* Header: dark blue band, red line on the bottom only, logo circle overlapping it */
 .page_header {
   position: relative;
-  height: 150px;
+  height: 100px;
   background: var(--navy);
   border-bottom: 6px solid var(--red);
   color: #fff;
@@ -50,7 +51,7 @@ h3 {
 
 .logo_circle {
   position: absolute;
-  top: 0;
+  top: 25px;
   left: 1.5rem;
   width: var(--logo);
   height: var(--logo);
@@ -109,9 +110,9 @@ main a {
 
 .btn {
   display: inline-block;
-  position: fixed;
-  top: 130px;
-  right: 20px;
+  position: absolute;
+  top: 75px;
+  right: 35px;
   z-index: 1000;
   width: 150px;
   height: 50px;
