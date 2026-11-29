@@ -51,6 +51,6 @@ To contribute, join and reach out to SVA at NC State leadership.
 
 ## Author
 
-**Brian Crouse**
+[**Brian Crouse**](https://github.com/ItsCrousie)
 
 © 2026 Student Veterans Alliance of North Carolina State University. All rights reserved.
